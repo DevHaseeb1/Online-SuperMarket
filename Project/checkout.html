@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SuperMart - Checkout</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="fas fa-shopping-basket me-2"></i>SuperMart</a>
+        </div>
+    </nav>
+
+    <main class="container py-5">
+        <div class="checkout-nav">
+            <span class="checkout-nav-item">Cart</span> 
+            <div class="checkout-divider"></div>
+            <span class="checkout-nav-item active">Checkout</span> 
+            <div class="checkout-divider"></div>
+            <span class="checkout-nav-item">Confirmation</span>
+        </div>
+
+        <div class="row">
+            <div class="col-lg-8">
+                <form id="payment-form">
+                    <div class="card p-4 mb-4 shadow-sm border-0">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="bg-primary text-white rounded-circle p-2 me-3" style="width: 40px; height:40px; text-align:center;">1</div>
+                            <h4 class="mb-0">Shipping Information</h4>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">First Name</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Last Name</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Address</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-5 mb-3">
+                                <label class="form-label">City</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <label class="form-label">State</label>
+                                <select class="form-select">
+                                    <option>Select...</option>
+                                    <option>NY</option>
+                                    <option>CA</option>
+                                    <option>TX</option>
+                                </select>
+                            </div>
+                            <div class="col-md-3 mb-3">
+                                <label class="form-label">Zip</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card p-4 mb-4 shadow-sm border-0">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="bg-primary text-white rounded-circle p-2 me-3" style="width: 40px; height:40px; text-align:center;">2</div>
+                            <h4 class="mb-0">Payment Details</h4>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Card Number</label>
+                            <div class="input-group">
+                                <span class="input-group-text"><i class="fas fa-credit-card"></i></span>
+                                <input type="text" class="form-control" placeholder="0000 0000 0000 0000" required>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Expiry Date</label>
+                                <input type="text" class="form-control" placeholder="MM/YY" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">CVV</label>
+                                <input type="text" class="form-control" placeholder="123" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-success btn-lg w-100 py-3 fw-bold shadow">Place Order</button>
+                </form>
+            </div>
+            
+            <div class="col-lg-4">
+                <div class="card p-4 shadow-sm border-0 bg-light">
+                    <h5 class="mb-3">Your Order</h5>
+                    <div id="checkout-side-items" class="border-bottom pb-3 mb-3">
+                        </div>
+                    <div class="d-flex justify-content-between mb-2">
+                        <span>Subtotal</span>
+                        <span class="fw-bold">$<span class="summary-subtotal">0.00</span></span>
+                    </div>
+                    <div class="d-flex justify-content-between mb-2">
+                        <span>Shipping</span>
+                        <span class="text-success"><span class="summary-shipping">0.00</span></span>
+                    </div>
+                    <div class="d-flex justify-content-between mb-2">
+                        <span>Tax</span>
+                        <span>$<span class="summary-tax">0.00</span></span>
+                    </div>
+                    <hr>
+                    <div class="d-flex justify-content-between fs-4">
+                        <span class="fw-bold">Total</span>
+                        <span class="fw-bold text-primary">$<span class="summary-total">0.00</span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer mt-auto"><div class="container text-center"><p>&copy; 2024 SuperMart.</p></div></footer>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
